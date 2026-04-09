@@ -4,8 +4,6 @@
 🚀 Currently mastering JavaScript and building real-world projects
 ⚡ Passionate about creating clean UI and interactive web experiences
 
----
-
 ## 🧠 Currently Learning
 
 * Advanced **JavaScript**
@@ -14,8 +12,6 @@
 * Building real-world UI components
 
 I believe the best way to learn development is by **building projects consistently**.
-
----
 
 ## 🛠️ Tech Stack
 
@@ -34,7 +30,6 @@ I believe the best way to learn development is by **building projects consistent
 * VS Code
 * Figma
 
----
 
 ## 📂 Current Projects
 
@@ -47,7 +42,6 @@ Here are some projects I'm building while learning:
 
 More projects coming soon as I continue improving my skills.
 
----
 
 ## 📈 Current Focus
 
@@ -57,15 +51,11 @@ Right now my focus is:
 * Building **small but polished projects**
 * Preparing to move into **advanced React development**
 
----
-
 ## 🌐 Connect With Me
 
 * GitHub: https://github.com/anuragnibhamishra
 * LinkedIn: https://www.linkedin.com/in/anuragnibhamishra
 * Twitter/X: https://x.com/anuragnmishra
 * Instagram: https://instagram.com/anuragnibhamishra
-
----
 
 ⭐ *Always learning. Always building.*
