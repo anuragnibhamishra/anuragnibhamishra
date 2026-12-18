@@ -1,61 +1,28 @@
-# Hi there 👋 I'm Anurag
+# Anurag Mishra
 
-💻 Aspiring Full Stack Web Developer
-🚀 Currently mastering JavaScript and building real-world projects
-⚡ Passionate about creating clean UI and interactive web experiences
+Full stack developer building fast, polished web apps with TypeScript, React, and PostgreSQL. I take projects from prototype to deployed product.
 
-## 🧠 Currently Learning
+## Tech Stack
 
-* Advanced **JavaScript**
-* **React**
-* Frontend architecture
-* Building real-world UI components
+**Languages:** TypeScript, JavaScript, Rust, SQL
+**Frontend:** React, Tailwind CSS, HTML, CSS, PWA
+**Backend:** Node.js, Express, Fastify, PostgreSQL
+**Tools & Deployment:** Git, GitHub, Vercel, Render, Supabase, Figma, VS Code
 
-I believe the best way to learn development is by **building projects consistently**.
+## Featured Projects
 
-## 🛠️ Tech Stack
+- **EndorFin**: personal finance PWA that tracks loans with interest and repayments alongside budgets and savings goals. Works offline. React, Fastify, PostgreSQL.
+- **FreshCart**: grocery delivery platform with separate flows for users, admins, and delivery partners, including live tracking. PERN stack.
+- **Phraze** (in progress): social-first Wordle-style game platform. React, TypeScript, PostgreSQL.
 
-**Frontend**
+## Mini Projects
 
-* HTML
-* CSS
-* Tailwind CSS
-* JavaScript
-* React (learning)
+- **MarkItDown**: real-time markdown preview
+- **TypeShyt**: typing test with customizable options
+- **Innvert**: dark mode PDF reader for night reading
+- **Pomodoro Widget**: always-on-top desktop timer built with Rust
+- **Daily Sudoku**: daily puzzle with scoring, streaks, and stats
 
-**Tools**
+## Connect
 
-* Git
-* GitHub
-* VS Code
-* Figma
-
-
-## 📂 Current Projects
-
-Here are some projects I'm building while learning:
-
-* ⏱ **Pomodoro Timer** – Productivity timer with animated progress ring
-* 🔐 **Password Generator** – Custom length, character options, and strength meter
-* 🕒 **Binary Clock** – Real-time clock displayed using binary lights
-* 💬 **Random Quote Generator** – Fetches philosophy quotes using an API
-
-More projects coming soon as I continue improving my skills.
-
-
-## 📈 Current Focus
-
-Right now my focus is:
-
-* Strengthening **core JavaScript**
-* Building **small but polished projects**
-* Preparing to move into **advanced React development**
-
-## 🌐 Connect With Me
-
-* GitHub: https://github.com/anuragnibhamishra
-* LinkedIn: https://www.linkedin.com/in/anuragnibhamishra
-* Twitter/X: https://x.com/anuragnmishra
-* Instagram: https://instagram.com/anuragnibhamishra
-
-⭐ *Always learning. Always building.*
+[GitHub](https://github.com/anuragnibhamishra) · [LinkedIn](https://www.linkedin.com/in/anuragnibhamishra) · [X](https://x.com/anuragnmishra) · [Instagram](https://instagram.com/anuragnibhamishra)
